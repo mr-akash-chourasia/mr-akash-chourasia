@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>I’m Akash🤝,  <br>a passionate Software Developer and BCA graduate, seeking an entry-level position or internship in software development.<br>I am skilled in building robust applications using Java, Spring Boot, JSP, HTML/CSS/JavaScript SQL, and JPA.<br>With strong problem-solving abilities and hands-on experience in both backend and frontend development⚡,<br> I am eager to contribute effectively to a development team while gaining valuable industry exposure and growing as a software engineer.
+<br><br>I’m Akash🤝,  <br>a passionate Software Developer and BCA graduate.<br>I am skilled in building robust applications using Java, Spring Boot, JSP, HTML/CSS/JavaScript SQL, and JPA.<br>With strong problem-solving abilities and have experience in both backend and frontend development⚡,<br> I am eager to contribute effectively to a development team while gaining valuable industry exposure and growing as a software engineer.
 
 
 ## 🌐 Socials:
